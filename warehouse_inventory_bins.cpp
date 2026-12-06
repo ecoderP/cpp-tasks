@@ -1,5 +1,5 @@
 // Written By Paul Onyebuchi
-// Title: M11 Lab - C++ WAREHOUSE INVENTORY BINS
+// Title: C++ WAREHOUSE INVENTORY BINS
 // Description: This project simulates inventory bins in house, using C++ Structures.
 
 #include <iostream>
